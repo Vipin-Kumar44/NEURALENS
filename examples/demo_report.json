@@ -1,0 +1,90 @@
+{
+  "commits_mined": 240,
+  "commits_skipped": 0,
+  "samples": {
+    "train": 2574,
+    "calibration": 864,
+    "test": 864
+  },
+  "audit": [
+    {
+      "name": "temporal_order",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "commit_disjoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unique_samples",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "feature_names",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "feature_causality",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "label_proxy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "finite_features",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "class_coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "calibration_isolated",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "audit_passed": true,
+  "status": "ok",
+  "threshold": 0.7201824288262295,
+  "target_recall": 0.95,
+  "test_metrics": {
+    "n": 864,
+    "positives": 37,
+    "recall": 1.0,
+    "missed": 0,
+    "selection_rate": 0.06828703703703703,
+    "reduction": 0.931712962962963,
+    "regression_commits": 11,
+    "missed_commits": 0,
+    "commit_recall": 1.0
+  },
+  "feature_weights": {
+    "is_fix": -2.432675796839292,
+    "lines_deleted": 1.8085858893699762,
+    "test_fail_rate": 1.2780088078760574,
+    "lines_added": -0.8612451772917618,
+    "file_test_fail_rate": 0.5439306326828235,
+    "min_dep_distance": -0.5144386016572198,
+    "reachable": 0.46665644466129336,
+    "n_reachable_changed": 0.46665644466129336,
+    "n_src_files": -0.26313574618134267,
+    "log_test_runs": -0.13691728828682506,
+    "direct_dependency": 0.07195023098418828,
+    "log_churn": -0.07073644674033921,
+    "log_hours_since_touch": 0.03248405700611682,
+    "log_max_file_touches": 0.009978954236366952,
+    "n_files": 0.0,
+    "touches_test_file": 0.0,
+    "touches_any_test": 0.0
+  }
+}
